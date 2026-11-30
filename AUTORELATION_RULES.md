@@ -454,6 +454,7 @@ When this resource arrives, the following resources are updated:
 
 | Source Relation | Updated Resource | Back-Relation | Type |
 |---|---|---|---|
+| `programomrade` | `utdanning-utdanningsprogram-programomrade` | `fag` | Many ↔ Many |
 | `skole` | `utdanning-utdanningsprogram-skole` | `fag` | Many ↔ Many |
 
 ## `utdanning-timeplan-faggruppe`
@@ -515,7 +516,6 @@ When this resource arrives, the following resources are updated:
 
 | Source Relation | Updated Resource | Back-Relation | Type |
 |---|---|---|---|
-| `fag` | `utdanning-timeplan-fag` | `programomrade` | Many ↔ Many |
 | `trinn` | `utdanning-utdanningsprogram-arstrinn` | `programomrade` | Many ↔ Many |
 | `utdanningsprogram` | `utdanning-utdanningsprogram-utdanningsprogram` | `programomrade` | Many ↔ Many |
 
