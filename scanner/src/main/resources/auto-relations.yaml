@@ -324,6 +324,10 @@ fint:
           target: utdanning-timeplan-rom
           back-relation: eksamen
         - source: utdanning-timeplan-fag
+          relation: programomrade
+          target: utdanning-utdanningsprogram-programomrade
+          back-relation: fag
+        - source: utdanning-timeplan-fag
           relation: skole
           target: utdanning-utdanningsprogram-skole
           back-relation: fag
@@ -371,10 +375,6 @@ fint:
           relation: undervisningsgruppe
           target: utdanning-timeplan-undervisningsgruppe
           back-relation: gruppemedlemskap
-        - source: utdanning-utdanningsprogram-programomrade
-          relation: fag
-          target: utdanning-timeplan-fag
-          back-relation: programomrade
         - source: utdanning-utdanningsprogram-programomrade
           relation: trinn
           target: utdanning-utdanningsprogram-arstrinn
